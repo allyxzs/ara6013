@@ -1,0 +1,33 @@
+{
+ "n": 6013,
+ "name": "City Fairs & Markets Chronicler",
+ "function": "Diary of market prices over the months",
+ "palette": "#fb8500",
+ "layout": "dial",
+ "port": 60130,
+ "defaults": [
+  68.0,
+  17.0,
+  3.0,
+  8.0
+ ],
+ "result": [
+  51.0,
+  6.38,
+  41.0,
+  25.0
+ ],
+ "inputs": [
+  "City events to record (market stalls and prices)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M18 44 l8-22 h68 l8 22 q-10 10-21 0 q-11 10-21 0 q-10 10-21 0 q-11 10-21 0 Z M28 58 v38 M92 58 v38 M20 96 h80\" fill=\"none\" stroke=\"#fb8500\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
